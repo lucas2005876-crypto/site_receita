@@ -1,0 +1,49 @@
+body {
+
+background-color: hsl(30, 54%, 90%);
+font-family: 'Outfit', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+-webkit-font-smoothing: antialiased;
+-moz-osx-font-smoothing: grayscale;
+
+  /* centro horizontal e espaço vertical */
+  display: flex;
+  justify-content: center; /* centraliza horizontalmente */
+  align-items: flex-start;
+  padding: 40px 20px;      /* espaçamento nas laterais para mobile */
+  min-height: 100vh;
+}
+
+.card{
+    width: 100%;
+    max-width: 1440px;
+    background-color: white;
+    border-radius: 32px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    padding: 48px;
+    margin: 15px 0;
+}
+
+.card-img{
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    margin-bottom: 20px;
+    object-fit: cover;
+    
+}
+
+
+p{
+    size: 16px;
+    color: hsl(30, 10%, 34%): 
+}
+h1{
+    color: hsl(24, 5%, 18%);
+}
+h2{
+    color: hsl(14, 45%, 36%);
+}
+h3{
+    color: hsl(332, 51%, 32%);
+}
